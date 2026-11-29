@@ -1,38 +1,42 @@
-- 👋 Hi, I’m @NMNDV<br />
-A nerd python developer, ML/data enthusiast, a business analyst, and a digital marketer.<br />
-I won the MSTC-WOC 2020 competition in data analytics and all my projects are available at Kaggle- kaggle.com/namandave/notebooks.<br />
-I was also a mentor in Django for girls - DSC, Gandhinagar.<br />
-I also know C/C++, Java, R, JavaScript languages, and DBMS, Computer Networks concepts and frameworks/APIs/Tools of ML as well as Data visualization and development. <br />
-I know data structures and algorithms too.<br />
-My functionality crosses over between analyst, machine learning/deep learning engineer, software developer.<br />
-I know about implementing ML/AI in applications especially when applications require Image Processing or NLP.<br /><br />
+# 👋 Hi, I'm @NMNDV
 
-- 👀 I’m interested in develoing solution to the problems that are arbitrary <br />
-i.e. the problems that may occur in any field and are solvable through any skills. <br />
-During my studies I've worked on almost all the aspects of the programming and development <br />
-and therefore I am interested in building solutions to the problems created by the challenges faced by the shifting demands.<br /><br />
+**Software Engineer III at Google | Building Software, Solving Problems**
 
-- 🌱 I’m currently a student of CSE, and have done two speciallizations (1) Machine Learning A-Z™: Hands-On Python & R In Data Science, <br />
-and 2) AI From The Data Center To The Edge – An Optimized Path Using Intel® Architecture) as well as an AI/ML product development internship. <br />
-An internship in which I built/developed applications and programs that included the AI-ML, primarily in the medical field. <br />
-Learned how the computer vision and NLP are used in real world applications and in the area of medical tools and software (Android/Web/Cloud).<br /><br />
+I'm a software engineer passionate about building impactful solutions to complex, open-ended problems. My interests span software engineering, scalable systems, distributed computing, AI/ML, and data-driven applications.
 
-- 💻 Skills: <br />
-C/C++,  Python,  Java,  JS  <br />
-Progamming language is a bridge between your thoughs and the computer, not a barrier<br />
-Machine Learning - Artificial Intelligence,  DBMS<br />
-Product Development / Management,  AdSense<br />
-Image Processing,  Data Analytics,  Data Mining, Web-scrapping<br /><br />
+I enjoy understanding problems at their core, exploring ideas across disciplines, and turning them into elegant, reliable, and scalable solutions.
 
-- 💞️ I’m looking to collaborate on any projects/problems related to the above mentioned areas.<br /><br />
+### 💻 Engineering Interests
+- Software Architecture & Distributed Systems
+- Scalability, Performance & Reliability
+- Backend Engineering & Cloud Infrastructure
+- Developer Productivity & Tooling
+- Machine Learning, AI & Data Science
 
-- 📫 How to reach me.<br />
-G-mail    : nmndv1024@gmail.com<br />
-Twitter   : @NMNDV<br />
-Instagram : nmndv<br /><br />
+### 🧠 Background
+- 🏢 Software Engineer III at **Google**
+- 🏆 Winner – MSTC-WOC 2020 Data Analytics Competition
+- 👨‍🏫 Former Django for Girls mentor – DSC, Gandhinagar
+- 🏥 Former AI/ML Product Development Intern, building medical applications using Computer Vision and NLP
+- 📊 [Kaggle Projects](https://www.kaggle.com/namandave/notebooks)
 
-- My other github accounts are: @Naman1233, and @CarbonDDR (collage purpose)
+### 🛠️ Technologies & Domains
+Python · C/C++ · Java · JavaScript · Machine Learning · Deep Learning · Computer Vision · NLP · Data Engineering · Databases · Cloud & Backend Development
+
+### 💡 Philosophy
+
+> Programming languages are bridges between your thoughts and computers, not barriers.
+
+I believe in solving problems without being constrained by domains, conventional approaches, or predefined technology choices. The problem should define the solution, not the other way around.
+
+### 📫 Connect
+- GitHub: [@NMNDV](https://github.com/NMNDV)
+- Kaggle: [namandave](https://www.kaggle.com/namandave/notebooks)
+- X: [@NMNDV](https://twitter.com/NMNDV)
+- Email: nmndv1024@gmail.com
+
+**Other GitHub accounts:** [@Naman1233](https://github.com/Naman1233) · [@CarbonDDR](https://github.com/CarbonDDR)
+
 <!---
-NMNDV/NMNDV is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-You can click the Preview link to take a look at your changes.
+NMNDV/NMNDV is a special repository because its README.md appears on your GitHub profile.
 --->
